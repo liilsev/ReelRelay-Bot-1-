@@ -1,0 +1,8 @@
+services:
+  reelrelay-bot:
+    build: .
+    container_name: reelrelay-bot-1
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/app/data
